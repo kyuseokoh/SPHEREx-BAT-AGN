@@ -15,4 +15,4 @@ Contents
                 Text and STIX Two Math, held in index.html)
 
 Companion to "SPHEREx Near-Infrared Spectrophotometry of Hot Dust in
-Swift-BAT AGN" (Oh et al., in preparation).
+Swift-BAT AGN" (Oh et al., submitted).

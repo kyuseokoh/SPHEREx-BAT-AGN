@@ -1,7 +1,7 @@
 SPHEREx Near-Infrared SED Decompositions of Swift-BAT AGN
 =========================================================
 
-Reference: Oh et al. (in preparation), SPHEREx Near-Infrared Spectrophotometry of Hot Dust in Swift-BAT AGN
+Reference: Oh et al. (submitted), SPHEREx Near-Infrared Spectrophotometry of Hot Dust in Swift-BAT AGN
 
 Contents
 --------

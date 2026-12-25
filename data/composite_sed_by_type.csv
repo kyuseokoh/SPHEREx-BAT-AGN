@@ -1,6 +1,6 @@
 # Composite SEDs by Seyfert type (Figure 3). Median rest-frame F_lambda normalized over 1.15-1.25 um,
 # with the 16th and 84th percentiles of the sources. The columns are described
-# in README.txt. See Oh et al. (in preparation), SPHEREx Near-Infrared Spectrophotometry of Hot Dust in Swift-BAT AGN.
+# in README.txt. See Oh et al. (submitted), SPHEREx Near-Infrared Spectrophotometry of Hot Dust in Swift-BAT AGN.
 lam_rest_um,all_N_Sy1,all_med_Sy1,all_p16_Sy1,all_p84_Sy1,all_N_Sy1.9,all_med_Sy1.9,all_p16_Sy1.9,all_p84_Sy1.9,all_N_Sy2,all_med_Sy2,all_p16_Sy2,all_p84_Sy2,matched_N_Sy1,matched_med_Sy1,matched_p16_Sy1,matched_p84_Sy1,matched_N_Sy1.9,matched_med_Sy1.9,matched_p16_Sy1.9,matched_p84_Sy1.9,matched_N_Sy2,matched_med_Sy2,matched_p16_Sy2,matched_p84_Sy2
 0.7614,273,1.46341,1.30391,1.68078,77,1.29658,1.15148,1.44450,244,1.29878,1.11691,1.43756,223,1.46341,1.30732,1.68318,76,1.29618,1.15058,1.43686,219,1.29874,1.11691,1.42894
 0.7848,273,1.39671,1.26776,1.61729,80,1.24114,1.14609,1.37094,248,1.25400,1.09692,1.38450,222,1.39721,1.26635,1.61690,79,1.23987,1.14445,1.36485,222,1.25219,1.10134,1.38055
