@@ -1,0 +1,78 @@
+# SPHEREx near-infrared SED decomposition of a Swift-BAT AGN
+# Source      : NGC1068  (Swift-BAT 105-month ID 144)
+# Class       : Sy1.9   quality grade: GOOD
+# Redshift    : 0.0035
+# RA, Dec     : 40.66960, -0.01329  (deg, J2000)
+# Galactic    : E(B-V) = 0.0287 mag (0.86 x SFD). The spectrum was corrected for it
+#               before the fit (Fitzpatrick 1999 curve, R_V = 3.1).
+# Spikes      : 1 continuum channel(s) excluded before the fit (mask_id = 10)
+# Fit (fiducial run, E-MILES library, no WISE band in the fit):
+#   T_hot   = 800 K   T_warm = 200 K   T_cold = n/a   (rest frame)
+#   A_V     = 1 mag   alpha = n/a (no disk component)   beta = 0
+#   SSP ages (Gyr): old = 3.2   young = 1.0
+#   log M_star/M_sun = 10.46   f_hot(4um) = 0.878   T_hot flag = L
+#   rms of the fractional residual = 4.3 %   chi2_red = 1.72
+# Wavelengths are in the observed frame. lam_rest = lam_obs/(1+z).
+# The model is F_lambda in erg s^-1 cm^-2 Angstrom^-1, one row per SPHEREx channel.
+# Columns:
+#   1 lam_obs_um   observed wavelength of the channel (micron)
+#   2 lam_rest_um  rest-frame wavelength (micron)
+#   3 model        total model
+#   4 stellar      stellar population (old + young, attenuated)
+#   5 disk         accretion-disk power law
+#   6 dust_hot     hot dust component
+#   7 dust_wc      warm + cold dust components
+#   8 masked       1 if the channel was excluded from the fit
+#   9 mask_id      -1 for a continuum channel used in the fit. Otherwise the
+#                  reason for the exclusion (rest-frame wavelengths in micron):
+#                  0 = He I + Pa-gamma 1.089
+#                  1 = [Fe II] + Pa-beta 1.276
+#                  2 = [Fe II] 1.645
+#                  3 = Pa-alpha 1.876
+#                  4 = [Si VI] 1.963
+#                  5 = H2 + Br-gamma 2.160
+#                  6 = Br-alpha 4.051
+#                  7 = CO2 ice 4.270
+#                  8 = CO ice 4.670
+#                  9 = H2O ice band 2.75-3.20
+#                 10 = spike (> 5 sigma from the running median of the continuum)
+# Reference   : Oh et al. (in preparation), SPHEREx Near-Infrared Spectrophotometry of Hot Dust in Swift-BAT AGN
+# Generated   : 2026-12-25
+# lam_obs    lam_rest   model        stellar      disk         dust_hot     dust_wc      masked mask_id
+  0.7361     0.7335     1.17448E-13  1.17447E-13  0.00000E+00  8.01427E-19  9.24048E-46  0      -1     
+  0.7531     0.7505     1.20732E-13  1.20730E-13  0.00000E+00  1.24429E-18  7.56624E-45  0      -1     
+  0.7678     0.7651     1.17296E-13  1.17294E-13  0.00000E+00  1.78736E-18  4.30510E-44  0      -1     
+  0.7853     0.7826     1.16883E-13  1.16880E-13  0.00000E+00  2.69819E-18  3.13684E-43  0      -1     
+  0.8042     0.8014     1.17878E-13  1.17874E-13  0.00000E+00  4.11186E-18  2.41728E-42  0      -1     
+  0.8234     0.8205     1.19401E-13  1.19395E-13  0.00000E+00  6.16795E-18  1.74387E-41  0      -1     
+  0.8429     0.8400     1.15935E-13  1.15926E-13  0.00000E+00  9.11011E-18  1.17904E-40  0      -1     
+  0.8659     0.8629     1.14790E-13  1.14776E-13  0.00000E+00  1.40557E-17  1.00010E-39  0      -1     
+  0.8865     0.8834     1.19687E-13  1.19666E-13  0.00000E+00  2.02588E-17  6.13397E-39  0      -1     
+  0.9076     0.9045     1.22716E-13  1.22687E-13  0.00000E+00  2.89351E-17  3.63548E-38  0      -1     
+  0.9300     0.9268     1.20512E-13  1.20470E-13  0.00000E+00  4.13673E-17  2.19028E-37  0      -1     
+  0.9549     0.9516     1.19206E-13  1.19146E-13  0.00000E+00  6.00598E-17  1.44489E-36  1      10     
+  0.9785     0.9751     1.20178E-13  1.20094E-13  0.00000E+00  8.39542E-17  7.96654E-36  0      -1     
+  1.0024     0.9989     1.21586E-13  1.21470E-13  0.00000E+00  1.15467E-16  4.09214E-35  0      -1     
+  1.0383     1.0347     1.21816E-13  1.21636E-13  0.00000E+00  1.80370E-16  4.12788E-34  0      -1     
+  1.0625     1.0588     1.20206E-13  1.19967E-13  0.00000E+00  2.38937E-16  1.79701E-33  1      0      
+  1.0882     1.0844     1.14647E-13  1.14330E-13  0.00000E+00  3.16578E-16  7.92291E-33  1      0      
+  1.1081     1.1043     1.09329E-13  1.08939E-13  0.00000E+00  3.89550E-16  2.38438E-32  1      0      
+  1.1203     1.1164     1.09051E-13  1.08611E-13  0.00000E+00  4.40542E-16  4.59869E-32  1      0      
+  1.1357     1.1318     1.08822E-13  1.08310E-13  0.00000E+00  5.11766E-16  1.02737E-31  0      -1     
+  1.1617     1.1577     1.08673E-13  1.08021E-13  0.00000E+00  6.51945E-16  3.79755E-31  0      -1     
+  1.1892     1.1851     1.07216E-13  1.06384E-13  0.00000E+00  8.31136E-16  1.42598E-30  0      -1     
+  1.2176     1.2134     1.06457E-13  1.05405E-13  0.00000E+00  1.05228E-15  5.22010E-30  0      -1     
+  1.2467     1.2424     1.05729E-13  1.04408E-13  0.00000E+00  1.32134E-15  1.84900E-29  1      1      
+  1.2744     1.2700     1.04351E-13  1.02729E-13  0.00000E+00  1.62158E-15  5.83143E-29  1      1      
+  1.3086     1.3041     1.03156E-13  1.01099E-13  0.00000E+00  2.05676E-15  2.24544E-28  1      1      
+  1.3410     1.3363     1.01922E-13  9.93820E-14  0.00000E+00  2.54015E-15  7.54158E-28  0      -1     
+  1.3721     1.3673     1.01315E-13  9.82424E-14  0.00000E+00  3.07223E-15  2.27518E-27  0      -1     
+  1.4110     1.4061     9.54571E-14  9.16177E-14  0.00000E+00  3.83933E-15  8.44075E-27  0      -1     
+  1.4387     1.4337     9.21200E-14  8.76626E-14  0.00000E+00  4.45738E-15  2.05356E-26  0      -1     
+  1.5238     1.5185     9.20499E-14  8.53120E-14  0.00000E+00  6.73791E-15  2.53883E-25  0      -1     
+  1.5535     1.5481     9.26622E-14  8.49908E-14  0.00000E+00  7.67138E-15  5.69656E-25  0      -1     
+  1.5834     1.5779     9.15137E-14  8.28279E-14  0.00000E+00  8.68580E-15  1.24648E-24  0      -1     
+  1.6204     1.6148     9.23999E-14  8.23633E-14  0.00000E+00  1.00366E-14  3.14077E-24  0      -1     
+  1.6403     1.6346     9.26409E-14  8.18330E-14  0.00000E+00  1.08080E-14  5.07138E-24  1      2      
+  2.4345     2.4261     7.67834E-14  2.24036E-14  0.00000E+00  5.43786E-14  1.21132E-18  0      -1     
+  4.4508     4.4354     1.20725E-13  2.43462E-15  0.00000E+00  7.78242E-14  4.04667E-14  0      -1     

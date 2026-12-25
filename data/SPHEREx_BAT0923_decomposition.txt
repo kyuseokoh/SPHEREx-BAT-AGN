@@ -1,0 +1,59 @@
+# SPHEREx near-infrared SED decomposition of a Swift-BAT AGN
+# Source      : 2MASSJ17472972-2252448  (Swift-BAT 105-month ID 923)
+# Class       : Sy1   quality grade: POOR
+# Redshift    : 0.0467
+# RA, Dec     : 266.87277, -22.87883  (deg, J2000)
+# Galactic    : E(B-V) = 0.8766 mag (0.86 x SFD). The spectrum was corrected for it
+#               before the fit (Fitzpatrick 1999 curve, R_V = 3.1).
+# Spikes      : 0 continuum channel(s) excluded before the fit (mask_id = 10)
+# Fit (fiducial run, E-MILES library, WISE W3 and W4 fitted jointly):
+#   T_hot   = 800 K   T_warm = 200 K   T_cold = 160 K   (rest frame)
+#   A_V     = 6 mag   alpha = n/a (no disk component)   beta = 1
+#   SSP ages (Gyr): old = 3.2   young = not required
+#   log M_star/M_sun = 11.34   f_hot(4um) = 0.000   T_hot flag = L
+#   rms of the fractional residual = 218.0 %   chi2_red = 217.16
+# Wavelengths are in the observed frame. lam_rest = lam_obs/(1+z).
+# The model is F_lambda in erg s^-1 cm^-2 Angstrom^-1, one row per SPHEREx channel.
+# Columns:
+#   1 lam_obs_um   observed wavelength of the channel (micron)
+#   2 lam_rest_um  rest-frame wavelength (micron)
+#   3 model        total model
+#   4 stellar      stellar population (old + young, attenuated)
+#   5 disk         accretion-disk power law
+#   6 dust_hot     hot dust component
+#   7 dust_wc      warm + cold dust components
+#   8 masked       1 if the channel was excluded from the fit
+#   9 mask_id      -1 for a continuum channel used in the fit. Otherwise the
+#                  reason for the exclusion (rest-frame wavelengths in micron):
+#                  0 = He I + Pa-gamma 1.089
+#                  1 = [Fe II] + Pa-beta 1.276
+#                  2 = [Fe II] 1.645
+#                  3 = Pa-alpha 1.876
+#                  4 = [Si VI] 1.963
+#                  5 = H2 + Br-gamma 2.160
+#                  6 = Br-alpha 4.051
+#                  7 = CO2 ice 4.270
+#                  8 = CO ice 4.670
+#                  9 = H2O ice band 2.75-3.20
+#                 10 = spike (> 5 sigma from the running median of the continuum)
+# Reference   : Oh et al. (in preparation), SPHEREx Near-Infrared Spectrophotometry of Hot Dust in Swift-BAT AGN
+# Generated   : 2026-12-25
+# lam_obs    lam_rest   model        stellar      disk         dust_hot     dust_wc      masked mask_id
+  0.7425     0.7094     1.31327E-16  1.31327E-16  0.00000E+00  0.00000E+00  1.04238E-51  0      -1     
+  0.7783     0.7436     1.75550E-16  1.75550E-16  0.00000E+00  0.00000E+00  8.32631E-50  0      -1     
+  0.8607     0.8223     2.61974E-16  2.61974E-16  0.00000E+00  0.00000E+00  4.82292E-46  0      -1     
+  1.5220     1.4541     9.98935E-16  9.98935E-16  0.00000E+00  0.00000E+00  5.06630E-31  0      -1     
+  4.0246     3.8450     1.56095E-16  1.56056E-16  0.00000E+00  0.00000E+00  3.89895E-20  0      -1     
+  4.0683     3.8867     1.49846E-16  1.49801E-16  0.00000E+00  0.00000E+00  4.49765E-20  0      -1     
+  4.2474     4.0579     1.27068E-16  1.26990E-16  0.00000E+00  0.00000E+00  7.79873E-20  1      6      
+  4.2897     4.0983     1.22196E-16  1.22108E-16  0.00000E+00  0.00000E+00  8.81517E-20  1      6      
+  4.4027     4.2062     1.08929E-16  1.08809E-16  0.00000E+00  0.00000E+00  1.20640E-19  0      -1     
+  4.4242     4.2268     1.05979E-16  1.05851E-16  0.00000E+00  0.00000E+00  1.27806E-19  0      -1     
+  4.4616     4.2625     1.00088E-16  9.99467E-17  0.00000E+00  0.00000E+00  1.41089E-19  1      7      
+  4.5741     4.3700     8.16028E-17  8.14150E-17  0.00000E+00  0.00000E+00  1.87817E-19  0      -1     
+  4.7149     4.5045     6.83149E-17  6.80520E-17  0.00000E+00  0.00000E+00  2.62875E-19  0      -1     
+  4.7493     4.5374     6.75756E-17  6.72912E-17  0.00000E+00  0.00000E+00  2.84380E-19  0      -1     
+  4.7833     4.5698     6.69254E-17  6.66184E-17  0.00000E+00  0.00000E+00  3.07012E-19  0      -1     
+  4.8883     4.6702     6.44046E-17  6.40188E-17  0.00000E+00  0.00000E+00  3.85797E-19  1      8      
+  4.9359     4.7156     6.31223E-17  6.26959E-17  0.00000E+00  0.00000E+00  4.26372E-19  0      -1     
+  4.9723     4.7504     6.20886E-17  6.16291E-17  0.00000E+00  0.00000E+00  4.59481E-19  0      -1     

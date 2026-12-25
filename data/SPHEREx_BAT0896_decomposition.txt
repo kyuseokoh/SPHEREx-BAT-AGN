@@ -1,0 +1,44 @@
+# SPHEREx near-infrared SED decomposition of a Swift-BAT AGN
+# Source      : 1RXSJ173728.0-290759  (Swift-BAT 105-month ID 896)
+# Class       : Sy1.9   quality grade: POOR
+# Redshift    : 0.0218
+# RA, Dec     : 264.36829, -29.13391  (deg, J2000)
+# Galactic    : E(B-V) = 1.9352 mag (0.86 x SFD). The spectrum was corrected for it
+#               before the fit (Fitzpatrick 1999 curve, R_V = 3.1).
+# Spikes      : 0 continuum channel(s) excluded before the fit (mask_id = 10)
+# NOTE        : no acceptable solution for this source (graded POOR).
+#               The model columns are zero and no fit parameters are given.
+# Wavelengths are in the observed frame. lam_rest = lam_obs/(1+z).
+# The model is F_lambda in erg s^-1 cm^-2 Angstrom^-1, one row per SPHEREx channel.
+# Columns:
+#   1 lam_obs_um   observed wavelength of the channel (micron)
+#   2 lam_rest_um  rest-frame wavelength (micron)
+#   3 model        total model
+#   4 stellar      stellar population (old + young, attenuated)
+#   5 disk         accretion-disk power law
+#   6 dust_hot     hot dust component
+#   7 dust_wc      warm + cold dust components
+#   8 masked       1 if the channel was excluded from the fit
+#   9 mask_id      -1 for a continuum channel used in the fit. Otherwise the
+#                  reason for the exclusion (rest-frame wavelengths in micron):
+#                  0 = He I + Pa-gamma 1.089
+#                  1 = [Fe II] + Pa-beta 1.276
+#                  2 = [Fe II] 1.645
+#                  3 = Pa-alpha 1.876
+#                  4 = [Si VI] 1.963
+#                  5 = H2 + Br-gamma 2.160
+#                  6 = Br-alpha 4.051
+#                  7 = CO2 ice 4.270
+#                  8 = CO ice 4.670
+#                  9 = H2O ice band 2.75-3.20
+#                 10 = spike (> 5 sigma from the running median of the continuum)
+# Reference   : Oh et al. (in preparation), SPHEREx Near-Infrared Spectrophotometry of Hot Dust in Swift-BAT AGN
+# Generated   : 2026-12-25
+# lam_obs    lam_rest   model        stellar      disk         dust_hot     dust_wc      masked mask_id
+  0.9077     0.8884     0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0      -1     
+  0.9293     0.9095     0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0      -1     
+  0.9511     0.9308     0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0      -1     
+  0.9736     0.9529     0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0      -1     
+  0.9971     0.9759     0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0      -1     
+  1.0957     1.0724     0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  1      0      
+  1.6399     1.6050     0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0.00000E+00  0      -1     
