@@ -37,7 +37,7 @@
 #                  9 = H2O ice band 2.75-3.20
 #                 10 = spike (> 5 sigma from the running median of the continuum)
 # Reference   : Oh et al. (submitted), SPHEREx Near-Infrared Spectrophotometry of Hot Dust in Swift-BAT AGN
-# Generated   : 2026-12-25
+# Generated   : 2026-12-31
 # lam_obs    lam_rest   model        stellar      disk         dust_hot     dust_wc      masked mask_id
   0.7440     0.7279     5.84701E-15  5.82738E-15  9.13225E-18  1.04947E-17  2.45593E-27  0      -1     
   0.7613     0.7448     6.00785E-15  5.98572E-15  8.72100E-18  1.34079E-17  5.81670E-27  0      -1     

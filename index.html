@@ -277,6 +277,7 @@ main { flex: 1 1 auto; min-height: 0; position: relative; overflow: hidden; }
 .guide figcaption { margin-top: 10px; }
 .guide .cap { font-size: 15px; line-height: 1.5; color: var(--ink2); font-style: italic; }
 .guide .cap i { font-style: normal; }
+.guide .cap sub { margin-right: 0.15em; }       /* room for the comma after it */
 .guide dl.keyed { margin: 4px 0 12px; display: grid; grid-template-columns: max-content minmax(0, 1fr);
                   gap: 7px 18px; align-items: baseline; max-width: var(--measure); }
 .guide dl.keyed dt { white-space: nowrap; display: flex; align-items: center; gap: 7px; }
@@ -406,7 +407,8 @@ main { flex: 1 1 auto; min-height: 0; position: relative; overflow: hidden; }
   .guide { font-size: 10pt; line-height: 1.42; }
   .guide .lead { font-size: 11pt; }
   .guide .cap, .guide ul.files small { font-size: 9pt; }
-  .guide h2 { font-size: 12pt; margin-top: 18px; break-after: avoid; }
+  .guide h2 { font-size: 12pt; margin-top: 14px; break-after: avoid; }
+  .guide dl.keyed { row-gap: 5px; }
   .guide .fig, .guide li, .guide dd, .cite { break-inside: avoid; }
   /* the table */
   .away .plate { display: none; }
@@ -508,9 +510,11 @@ main { flex: 1 1 auto; min-height: 0; position: relative; overflow: hidden; }
     <span data-guidefig></span>
     <figcaption>
       <p class="cap"><i>Q0241+622 (BAT 147).</i> Left: the SPHEREx range in the rest frame, with the
-      residuals below in units of <i>&sigma;</i>. Right: the same model extended to the WISE
+      residuals below in units of <i>&sigma;</i><sub>tot</sub>, the statistical error and the 4%
+      systematic term added in quadrature. Right: the same model extended to the WISE
       <i>W</i>3 and <i>W</i>4 bands.</p>
-      <p>The gray points are the SPHEREx measurements and the squares are the WISE bands. The
+      <p>The gray points are the SPHEREx channels outside the masked emission lines and ice
+      bands, and the squares are the WISE bands. The
       curves are the stellar population, the disk power law, and the hot, warm, and cold dust.
       The black curve is their sum. Beyond the SPHEREx range the stellar curve is drawn as a
       Rayleigh-Jeans tail. A WISE band is used in the fit and drawn only when its magnitude has
@@ -530,11 +534,13 @@ main { flex: 1 1 auto; min-height: 0; position: relative; overflow: hidden; }
     <dt><span class="cls"><span data-sym="Sy2"></span>Sy2</span></dt>
     <dd>Type 2.</dd>
     <dt><span class="cls"><span data-sym="x"></span><span class="sc">BZQ, BZB, BZG</span></span></dt>
-    <dd>Flat-spectrum radio quasars, BL Lac objects, and galaxy-dominated blazars.</dd>
+    <dd>Flat-spectrum radio quasars, BL Lac objects, and galaxy-dominated blazars.
+    Sy1/lens and <span class="sc">BZQ</span>/lens mark lensed quasars.</dd>
     <dt>Grade</dt>
     <dd>The rms of the fractional residual over the continuum channels:
     <span class="sc">GOOD</span> up to 5%, <span class="sc">FAIR</span> up to 15%,
-    <span class="sc">POOR</span> above 15%. Eight sources have no acceptable solution and are listed without fit values.</dd>
+    <span class="sc">POOR</span> above 15%. The paper excludes the 55
+    <span class="sc">POOR</span> fits from its analysis. Eight sources have no acceptable solution and are listed without fit values.</dd>
     <dt><span data-glyph="C"></span></dt>
     <dd><var>T</var><sub>hot</sub> is constrained, 800 &lt; <var>T</var><sub>hot</sub> &lt; 1800&nbsp;K.</dd>
     <dt><span data-glyph="L"></span></dt>
@@ -544,7 +550,8 @@ main { flex: 1 1 auto; min-height: 0; position: relative; overflow: hidden; }
     <dd><var>T</var><sub>hot</sub> is at the upper bound, 1800&nbsp;K or higher.
     <var>T</var><sub>hot</sub> and <var>f</var><sub>hot</sub> are lower limits.</dd>
     <dt><span><var>f</var><sub>hot</sub></span></dt>
-    <dd>The share of the hot component in the dust luminosity at rest-frame 4&nbsp;&mu;m.</dd>
+    <dd>The hot-dust fraction, the share of the hot component in the dust luminosity at
+    rest-frame 4&nbsp;&mu;m.</dd>
     <dt><span><var>T</var><sub>dust,eff</sub></span></dt>
     <dd>The mean of the hot, warm, and cold dust temperatures, weighted by their luminosities
     at rest-frame 4&nbsp;&mu;m.</dd>
@@ -578,8 +585,8 @@ main { flex: 1 1 auto; min-height: 0; position: relative; overflow: hidden; }
   <h2>Sources and citation</h2>
   <p>The sources are from the Swift-BAT 105-month catalog (Oh et al. 2018, ApJS, 235, 4). The
   optical types and redshifts are from Koss et al. (2022, ApJS, 261, 2) and Oh et al. (2022,
-  ApJS, 261, 4). The SPHEREx spectrophotometry and the decompositions shown here are our
-  own.</p>
+  ApJS, 261, 4). The SPHEREx spectrophotometry is from the NASA/IPAC Infrared Science
+  Archive (IRSA). The decompositions are our own.</p>
   <p>Please cite the paper when using these data.</p>
   <div class="cite"><span id="citetext">Oh et al., submitted, &ldquo;SPHEREx Near-Infrared
   Spectrophotometry of Hot Dust in Swift-BAT AGN&rdquo;</span>
@@ -706,7 +713,7 @@ const COLS = {
   mstar: { h: "log <var>M</var><sub>&#8902;</sub>", u: "<var>M</var><sub>&#8857;</sub>", num: true,
            t: "Stellar mass with its bootstrap uncertainty" },
   fhot:  { h: "<var>f</var><sub>hot</sub>", num: true,
-           t: "Share of the hot component in the dust luminosity at rest-frame 4 " + MU },
+           t: "Hot-dust fraction, the share of the hot component in the dust luminosity at rest-frame 4 " + MU },
   teff:  { h: "<var>T</var><sub>dust,eff</sub>", u: "K", num: true,
            t: "Effective dust temperature, weighted by the luminosities at rest-frame 4 " + MU },
   lhot:  { h: "log <var>L</var><sub>hot</sub>", u: "erg&nbsp;s<sup>&minus;1</sup>", num: true,

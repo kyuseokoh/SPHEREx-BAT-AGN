@@ -66,9 +66,17 @@ accretion-disk power law, F_nu ~ nu^-alpha, and is n/a for a fit
 without that component. beta is the emissivity index of the warm and
 cold dust.
 
+The class in the header of each file is the optical type as grouped in
+the paper. Sy1 comprises types 1 to 1.8. BZQ, BZB, and BZG are
+flat-spectrum radio quasars, BL Lac objects, and galaxy-dominated
+blazars. Sy1/lens and BZQ/lens mark lensed quasars. The quality grade
+is GOOD for an rms of the fractional residual up to 5%, FAIR up to
+15%, and POOR above 15%. The paper excludes the 55 POOR fits from its
+analysis.
+
 Eight sources (BAT 9, 276, 387, 412, 847, 896, 929, and 1110) have no
 acceptable solution and are graded POOR.
 
 Please cite the paper when using these data.
 Contact: Kyuseok Oh (oh@kasi.re.kr)
-Generated: 2026-12-25
+Generated: 2026-12-31
